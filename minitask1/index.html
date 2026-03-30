@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM APPLICATION</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="main-container">
+      <label for="password">Password</label>
+      <div class="container-input">
+        <input
+          type="password"
+          aria-hidden="false"
+          name="password"
+          id="password"
+          aria-selected="true"
+        />
+        <button class="btn-icon-eye-off">
+          <img
+            class="icon"
+            src="./fi_eye-off.svg"
+            alt="icon eye off"
+            aria-label="hide password"
+            aria-pressed="false"
+          />
+        </button>
+        <button class="btn-icon-eye-on hidden">
+          <img
+            class="icon"
+            src="./fi_eye.svg"
+            alt="icon eye-on"
+            aria-label="open password"
+            aria-pressed="false"
+          />
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
