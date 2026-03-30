@@ -1,0 +1,53 @@
+nav {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+  background-color: aqua;
+  & ul {
+    width: 100%;
+    list-style: none;
+    display: none;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.btn-hamburger {
+  width: 40px;
+  height: 40px;
+}
+
+.menu-hamburger {
+  position: absolute;
+  left: 10px;
+  top: 60px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@media screen and (min-width: 425px) {
+  nav {
+    & ul {
+      display: flex;
+      align-items: start;
+      gap: 20px;
+    }
+  }
+
+  .btn-hamburger {
+    display: none;
+  }
+  .menu-hamburger {
+    display: none;
+  }
+}
